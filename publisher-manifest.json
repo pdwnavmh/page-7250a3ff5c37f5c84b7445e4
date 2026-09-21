@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "4417b4011a5f15897fab4a34",
+  "owner": "pdwnavmh",
+  "repo": "page-7250a3ff5c37f5c84b7445e4",
+  "title": "好家伙",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7250a3ff5c37f5c84b7445e4",
+      "a": "好家伙",
+      "b": "2027官方最新地址导航",
+      "entity": "好家伙",
+      "brand": "好家伙",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "6158ec56da01a511a10440cfb911bac1f601e9dc8592c8d4cdf8f16bbab796b1",
+      "content": {
+        "primary_entity": "好家伙",
+        "keyword1": "好家伙",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "好家伙支持在常用设备上配置订阅，选择对应系统的客户端即可开始。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "选好套餐与设备客户端，完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "按需选择套餐并配置订阅",
+          "AI_DESCRIPTION": "，聚焦海外网络加速场景，提供基础版、旗舰版与团队版三档订阅。基础版每月 100GB 流量、支持 3 台设备；旗舰版每月 300GB 流量、支持 5 台设备，并配有 IPLC 专线游戏加速优化；团队版每月 1000GB 流量、支持 20 台设备，可定制企业路由。设备端可选对应客户端完成订阅导入，按自身流量与设备数选择合适的档位即可。",
+          "AI_FEATURES_INTRO": "从流量、设备数与线路三个维度理解套餐差异。",
+          "AI_FEATURES_TITLE": "订阅配置要点",
+          "AI_FEATURE_TEXT_1": "基础版适合单人日常浏览，旗舰版在流量与游戏线路上更充裕，团队版面向多设备协作。",
+          "AI_FEATURE_TEXT_2": "基础版 3 台、旗舰版 5 台、团队版 20 台，按家里与随身设备数量对应选择档位。",
+          "AI_FEATURE_TEXT_3": "月付与年付均可，年付折算后每月成本更低，长期使用可按年付方案配置订阅。",
+          "AI_FEATURE_TITLE_1": "套餐按用量区分",
+          "AI_FEATURE_TITLE_2": "设备数量对应档位",
+          "AI_FEATURE_TITLE_3": "计费周期灵活",
+          "AI_GUIDE_INTRO": "先确定用量与设备，再对照客户端文档完成订阅导入。",
+          "AI_GUIDE_TITLE": "三步完成订阅配置",
+          "AI_HERO_INTRO": "好家伙面向海外网络加速需求，提供基础版、旗舰版与团队版三档订阅方案，覆盖日常浏览、流媒体与游戏加速等场景。根据流量预算与设备数量选档，在对应客户端导入订阅后即可使用。",
+          "AI_HERO_SUBTITLE": "海外加速订阅按需选档",
+          "AI_HIGHLIGHT_1": "基础版每月 100GB，3 台设备",
+          "AI_HIGHLIGHT_2": "旗舰版每月 300GB，5 台设备",
+          "AI_HIGHLIGHT_3": "团队版每月 1000GB，20 台设备",
+          "AI_PLANS_INTRO": "基础版 ¥15/月，旗舰版 ¥35/月，团队版 ¥85/月；三档均提供年付价格，年付折算后更划算。",
+          "AI_PLANS_TITLE": "套餐对比与选择",
+          "AI_STEP_TEXT_1": "按日常流量消耗与在线设备数量，从基础版、旗舰版、团队版中确定档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的流量额度、设备上限与线路类型，确认是否满足流媒体或游戏加速需要。",
+          "AI_STEP_TEXT_3": "在对应设备客户端中导入订阅配置，按客户端文档完成设置并开始使用。",
+          "AI_STEP_TITLE_1": "选择服务档位",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "好家伙订阅选档指南",
+          "AI_FAQ_ANSWER_1": "基础版每月 100GB 流量、3 台设备同时在线，年付仅需 ¥150；旗舰版每月 300GB、5 台设备，年付 ¥350；团队版每月 1000GB、20 台设备，年付 ¥850。",
+          "AI_FAQ_ANSWER_2": "常见桌面与移动系统可通过第三方客户端配置，路由器系统按对应客户端文档操作，具体兼容性以所选客户端说明为准。",
+          "AI_FAQ_ANSWER_3": "独立空间通常在客户端中新建配置组、导入订阅后使用，可避免与其他代理规则冲突，具体步骤见客户端文档。",
+          "AI_FAQ_ANSWER_4": "按年付比按月付节省两个月费用，长期使用更划算；若设备多、流量需求大，团队版折算后每月成本也较均衡。",
+          "AI_FAQ_ANSWER_5": "先统计常用设备数量与月流量，再对照三档套餐的设备上限和流量额度选择；需要流媒体解锁与游戏加速可优先考虑旗舰版。",
+          "AI_FAQ_INTRO": "套餐差异、设备数量、导入方式与计费周期。",
+          "AI_FAQ_QUESTION_1": "三档套餐分别包含多少流量和设备？",
+          "AI_FAQ_QUESTION_2": "支持哪些设备系统和客户端？",
+          "AI_FAQ_QUESTION_3": "如何导入订阅到客户端？",
+          "AI_FAQ_QUESTION_4": "按年付比按月付便宜多少？",
+          "AI_FAQ_QUESTION_5": "我应该选择哪个套餐？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "hnswfw.cn",
+    "host": "hnswfw.cn"
+  },
+  "file_hashes": {
+    "index.html": "8f78042091909423392ccfcbcacc0012b66b92fb24c27476f8936b78b573e23e",
+    "sitemap.xml": "9cc33d2164deb00ce1be48ead0367b4580a9acbe55c39eb3488816fadaf1a97e",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "cbfdb010470a7bcaab78914f81198247c6115c0049c1d3a23b049e55391778ee",
+    "robots.txt": "0b8f68cab1a2f548e3abcbaa401719f5a9f4bd8282f536cfa28f97138f1c292d",
+    "f4bd2678ac4efa809173d6dc288fa257.txt": "938ee29c895947b6c5b26ecaeb53ade022a29f8e1b39d33ba90bf03d409b8452"
+  },
+  "revision": "a1bf84b92298b16ec66da23a60d85fb1897f73ca3284363536e151030da2703b"
+}
